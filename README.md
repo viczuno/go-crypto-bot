@@ -384,3 +384,8 @@ credentials. Runtime web credentials should be SELECT-only; ingestion needs writ
 but not schema ownership. See [Operations runbook](docs/OPERATIONS.md) for roles,
 backup/recovery and release verification. Financial charts use
 [TradingView Lightweight Charts](https://www.tradingview.com/).
+
+## License
+
+[CC0 1.0 Universal](LICENSE). Third-party dependencies and market data from
+CoinGecko remain under their own terms.
